@@ -72,4 +72,22 @@ name = "sahil"  # * valid variable name because it starts with a letter
 
 # 3. invalid  bcaue of the special character
 # name@  = "sahil"  # * invalid variable name because it starts with a special character
+# valid case
 name_ = "sahil"  # * valid variable name because it starts with a letter
+
+# ====================================================================================================
+
+# !name convention in python
+
+# pascal Case = "this is pascal case" every word starts with a capital letter
+#  and no spaces or underscores are used between words.
+StudentName = "sahil"
+
+#  camel name = "this is camel case" first word starts with a lowercase letter and
+#  subsequent words start with a capital letter, with no spaces or underscores used between words.
+studentName = "sahil"
+
+# snake case = "this is snake case" all words are in lowercase and separated by underscores.
+studnet_name = "sahil"
+
+# * this is widely used in python and it is the most common naming convention in python.
